@@ -1,5 +1,7 @@
 # CreditWise – Loan Approval Prediction System
 
+Live Demo: [Click Here to Try CreditWise](https://creditwise-loan-approval-sys.streamlit.app/)
+
 A Streamlit app based on the supplied CreditWise notebook. Applicants enter their information directly in the form. **No database setup and no CSV upload are required to use the app.**
 
 ## Models
